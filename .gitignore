@@ -1,0 +1,13 @@
+# Ignore contents in activations, models, and results directories
+/.vscode/
+/activations/
+/models/
+/results/
+/results
+
+# Ignore all __pycache__ folders
+/__pycache__/
+**/__pycache__/
+/logs/
+
+run_*
