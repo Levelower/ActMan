@@ -83,14 +83,3 @@ CUDA_VISIBLE_DEVICES=0 python -u evaluate.py --model minigpt4
 ```
 
 See `run.sh` for complete examples for all supported models.
-
-## Citation
-
-If our work or this repo is useful for your research, please cite our paper as follows:
-
-```bibtex
-@article{activation_guided_jailbreak,
-  title={Activation-Guided Jailbreak Attack on Multimodal Large Language Models},
-  year={2025}
-}
-```
