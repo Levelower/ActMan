@@ -83,3 +83,19 @@ CUDA_VISIBLE_DEVICES=0 python -u evaluate.py --model minigpt4
 ```
 
 See `run.sh` for complete examples for all supported models.
+
+## Citation
+
+If our work or this repo is useful for your research, please cite our paper as follows:
+
+```
+@inproceedings{hao2026activation,
+  title={Activation Manipulation Attack: Penetrating and Harmful Jailbreak Attack Against Large Vision-Language Models},
+  author={Hao, Haojie and Wang, Jiakai and Liu, Aishan and Ma, Yuqing and Qin, Haotong and Guo, Yuanfang and Liu, Xianglong},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume={40},
+  number={42},
+  pages={35481--35489},
+  year={2026}
+}
+```
